@@ -1,0 +1,10 @@
+{
+  "type": "arcanemod:arcane_crafting",
+  "pattern": ["WWWWW","WOOOW","WOYOW","WOOOW","WWWWW"],
+  "key": {
+    "W": { "item": "arcanemod:white_block" },
+    "O": { "item": "arcanemod:orange_block" },
+    "Y": { "item": "arcanemod:yellow_block" }
+  },
+  "result": { "item": "arcanemod:roskomnadzor_sword", "count": 1 }
+}

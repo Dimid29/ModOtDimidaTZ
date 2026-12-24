@@ -1,0 +1,10 @@
+{
+  "type": "arcanemod:arcane_crafting",
+  "pattern": ["PPPPP","PGGGP","PGMGP","PGGGP","PPPPP"],
+  "key": {
+    "P": { "item": "arcanemod:pink_block" },
+    "G": { "item": "arcanemod:gray_block" },
+    "M": { "item": "arcanemod:magenta_block" }
+  },
+  "result": { "item": "arcanemod:zloibniy_zayats", "count": 1 }
+}

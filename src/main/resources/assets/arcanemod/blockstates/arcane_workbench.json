@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "arcanemod:block/arcane_workbench" }
+  }
+}

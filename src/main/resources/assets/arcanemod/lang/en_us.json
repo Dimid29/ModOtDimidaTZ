@@ -1,0 +1,17 @@
+{
+  "itemGroup.arcanemod.arcane_tab": "Arcane Mod",
+  "block.arcanemod.white_block": "White Block",
+  "block.arcanemod.orange_block": "Orange Block",
+  "block.arcanemod.magenta_block": "Magenta Block",
+  "block.arcanemod.light_blue_block": "Light Blue Block",
+  "block.arcanemod.yellow_block": "Yellow Block",
+  "block.arcanemod.lime_block": "Lime Block",
+  "block.arcanemod.pink_block": "Pink Block",
+  "block.arcanemod.gray_block": "Gray Block",
+  "block.arcanemod.light_gray_block": "Light Gray Block",
+  "block.arcanemod.cyan_block": "Cyan Block",
+  "block.arcanemod.arcane_workbench": "Arcane Workbench",
+  "item.arcanemod.roskomnadzor_sword": "Roskomnadzor Sword",
+  "item.arcanemod.zloibniy_zayats": "Angry Hare",
+  "container.arcanemod.arcane_workbench": "Arcane Workbench"
+}
